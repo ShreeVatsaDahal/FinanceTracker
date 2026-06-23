@@ -27,9 +27,16 @@ def accounts():
     tracker.update({"Savings":savings})
     for key,value in tracker.items():
        
-     print(key,value)
-    return tracker
-accounts()    
+     print(f"You have spended {value} in {key}")
+    return tracker 
+Datas=accounts() 
+def comparisons(Datas):
+    sorted_data = sorted(Datas.items(), key=lambda x: x[1], reverse=True)
+    
+    labels = ["highest", "second highest", "third highest", "fourth highest", "fifth highest"]
+    
+    for i in range(min(5, len(sorted_data))):
+        key, value = sorted_data[i]
+        print(f"Your {labels[i]} expense is {key}, amounting to {value}")
 
-def comparisons():
-  pass
+comparisons(Datas)
