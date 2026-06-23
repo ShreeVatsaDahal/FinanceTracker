@@ -1,0 +1,13 @@
+def tracker():
+    tracker={"Income":income,"Rent":housing,
+             |"Grocery"=grocery,}
+    income=float(input("Enter your monthly income"))
+    housing=float(input("Enter your monthly rental expenses"))
+    grocery=float(input("Enter your monthly groceries expenses"))
+    travel=float(input("Enter your monthly travel expenses"))
+    utilities=float(input("Enter your monthly utilities"))
+    miscellaneous=float(input("Enter your monthly miscellaneous expense"))
+    investments=float(input("Enter your monthly investments"))
+    savings=(income)-(housing+grocery+travel+utilities+miscellaneous+investments)
+
+    
