@@ -1,4 +1,4 @@
-def tracker():
+def accounts():
 
     income=float(input("Enter your monthly income : "))
     housing=float(input("Enter your monthly rental expenses : "))
@@ -18,16 +18,18 @@ def tracker():
      for i in range(n):
            
         keys=input("Enter your extra expenditure-title of the month : ")
-        values=float(input("Enter your expense"))
+        values=float(input("Enter your expense : "))
         tracker.update({keys:values})
     
         extra_total += values
 
     savings=(income)-(housing+grocery+travel+utilities+miscellaneous+investments+extra_total)
     tracker.update({"Savings":savings})
-    for i in tracker:
+    for key,value in tracker.items():
        
-     print(i)
-tracker()    
+     print(key,value)
+    return tracker
+accounts()    
 
-    
+def comparisons():
+  pass
