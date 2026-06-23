@@ -34,14 +34,16 @@ def accounts():
     for key, value in tracker.items():
         if key == "Savings":
             st.write(f"Your savings for this month is {value}")
+        elif key=="Income":
+            st.write(f"Your Income for this month is {value}")
         else:
             st.write(f"You have spended {value} in {key}")
 
     return tracker
 
-
 def comparisons(Datas):
-    sorted_data = sorted(Datas.items(), key=lambda x: x[1], reverse=True)
+    expenses_only = {k: v for k, v in Datas.items() if k not in ("Income", "Savings")}
+    sorted_data = sorted(expenses_only.items(), key=lambda x: x[1], reverse=True)
 
     labels = ["highest", "second highest", "third highest", "fourth highest", "fifth highest"]
 
