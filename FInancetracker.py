@@ -26,8 +26,11 @@ def accounts():
     savings=(income)-(housing+grocery+travel+utilities+miscellaneous+investments+extra_total)
     tracker.update({"Savings":savings})
     for key,value in tracker.items():
+     if key=="Savings":
+        print(f"Your savings for this month is {value}")
+     else:
        
-     print(f"You have spended {value} in {key}")
+      print(f"You have spended {value} in {key}")
     return tracker 
 Datas=accounts() 
 def comparisons(Datas):
