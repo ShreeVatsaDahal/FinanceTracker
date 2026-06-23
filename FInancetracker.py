@@ -9,5 +9,5 @@ def tracker():
     miscellaneous=float(input("Enter your monthly miscellaneous expense"))
     investments=float(input("Enter your monthly investments"))
     savings=(income)-(housing+grocery+travel+utilities+miscellaneous+investments)
-
+aaa=5
     
